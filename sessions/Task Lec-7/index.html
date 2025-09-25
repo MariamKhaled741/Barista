@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barista</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!-- navbar section  -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary z-3  position-fixed  rounded-pill px-4 py-3 bg-opacity-50"
+        data-bs-theme="dark">
+        <div class="container-fluid">
+            <img class="nav-logo " src="./imgs/coffee-beans.png" alt="">
+            <a class="navbar-brand fs-2 px-2 fw-bolder" href="#">Barista</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-4">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link text-capitalize" href="#">about</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-capitalize" href="#">Our Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-capitalize" href="#">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-capitalize" href="#">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="text-capitalize mx-2 btn btn-outline-info rounded-pill px-5 py-3" href="#">Reservation
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slider section  -->
+    <div class="slider-section position-relative min-vh-100">
+        <div class="main-slider  position-absolute  start-0 ">
+            <div id="carouselExampleFade" class="carousel slide carousel-fade vh-100" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item vh-100 overflow-hidden active">
+                        <img src="./imgs/happy-loving-couple-bakers-drinking-coffee-looking-notebook.jpg"
+                            class="d-block w-100 min-vh-100" alt="...">
+                    </div>
+                    <div class="carousel-item vh-100 overflow-hidden">
+                        <img src="./imgs/happy-waitress-giving-coffee-customers-while-serving-them-coffee-shop.jpg"
+                            class="d-block w-100 min-vh-100" alt="...">
+                    </div>
+                    <div class="carousel-item vh-100 overflow-hidden">
+                        <img src="./imgs/young-female-barista-wear-face-mask-serving-take-away-hot-coffee-paper-cup-consumer-cafe.jpg"
+                            class="d-block w-100 min-vh-100" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="slider-data text-center   position-absolute mt-5 top-50 start-50 translate-middle z-3">
+            <div class="slider-data2 text-white position-relative">
+                <p>welcome to Barista.co</p>
+                <h1 class="display-1 fw-bolder">Cafe Klang</h1>
+                <h3 class="fs-4 lead ">your favourite coffee daily lives.</h3>
+                <a class="btn m-2 btn-outline-light border-0 rounded-pill" href="#">Our Story</a>
+                <a class="btn btn-danger rounded-pill " href="#">Check Menu</a>
+            </div>
+        </div>
+    </div>
+    <!-- about section -->
+
+    <div class="about row py-5 ">
+        <div class="vid col-6 d-flex align-items-center justify-content-center">
+            <video autoplay loop muted src="./imgs/videos/pexels-mike-jones-9046237.mp4">
+            </video>
+            <p class="vid-text">
+                We Started Since 2009. <br>
+                Best Cafe in Klang.
+            </p>
+        </div>
+
+        <div class="text col-6 align-content-center text-white">
+            <p>Barista.co</p>
+            <h2 class="fw-bold">
+                Cafe KL
+            </h2>
+            <p>
+                The café had been in the town for as long as anyone could remember, and it had become a beloved
+                institution
+                among the locals.
+                The café was run by a friendly and hospitable couple, Mr. and Mrs. Johnson. Barista Cafe is free
+                Bootstrap 5
+                HTML layout provided by <a href="#">Tooplate.</a>
+                <br>
+                <a class="btn text-white text-decoration-none border rounded-pill px-4 py-2 my-5 border-2" href="#">meet
+                    baristas</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Cards section  -->
+
+    <div class="cards-section vh-100 overflow-auto py-5">
+        <div class="cards-title d-flex h-25 text-white flex-column align-items-center justify-content-end">
+            <p>Creative Baristas</p>
+            <h2 class="display-4 fw-bolder mb-5">Meet People</h2>
+        </div>
+        <div class="cards row h-75 mx-3">
+            <div class="card2 col-sm-12 col-md-6 col-lg-4 col-xl-3 ord-sm-1 order-md-2">
+                <div class="card position-relative h-100">
+
+                    <img src="./imgs/team/smiley-business-woman-working-cashier.jpg"
+                        class="card-img-top position-absolute top-0 start-0" alt="...">
+
+                    <div class="card-body z-3 text-white position-absolute bottom-0 start-0">
+                        <h5 class="card-title">Steve</h5>
+                        <p class="card-text">your favourite coffee daily lives tempor.</p>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="card2 col-sm-12 col-md-6 col-lg-4 col-xl-3 ord-sm-2 order-md-1">
+                <div class="card position-relative h-100">
+
+                    <img src="./imgs/team/portrait-elegant-old-man-wearing-suit.jpg"
+                        class="card-img-top position-absolute top-0 start-0" alt="...">
+
+                    <div class="card-body z-3 text-white position-absolute bottom-0 start-0">
+                        <h5 class="card-title">Sandra</h5>
+                        <p class="card-text">your favourite coffee daily lives.</p>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="card2 col-sm-12 col-md-6 col-lg-4 col-xl-3 ord-sm-2 order-md-1">
+                <div class="card position-relative h-100">
+
+                    <img src="./imgs/team/cute-korean-barista-girl-pouring-coffee-prepare-filter-batch-brew-pour-working-cafe.jpg"
+                        class="card-img-top position-absolute top-0 start-0" alt="...">
+
+                    <div class="card-body z-3 text-white position-absolute bottom-0 start-0">
+                        <h5 class="card-title">Jackson</h5>
+                        <p class="card-text">your favourite coffee daily lives.</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="card2 col-sm-12 col-md-6 col-lg-4 col-xl-3 ord-sm-2 order-md-1">
+                <div class="card position-relative h-100">
+
+                    <img src="./imgs/team/small-business-owner-drinking-coffee.jpg"
+                        class="card-img-top position-absolute top-0 start-0" alt="...">
+
+                    <div class="card-body z-3 text-white position-absolute bottom-0 start-0">
+                        <h5 class="card-title">Michelle</h5>
+                        <p class="card-text">your favourite coffee daily consectetur..</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="menu row">
+        <div class="parent vh-100">
+            <div class="menu-1 col-6">
+                <div class="header">
+                    <h2>Delicious Menu</h2>
+                    <h3>Breakfast</h3>
+                </div>
+                <div class="content">
+                    <h3 class="float-end dollar">$12.50</h3>
+                    <h3>Pancakes</h3>
+                    <hr>
+                    <p>Fresh brewed coffee and steamed milk</p>
+                    <h3 class="float-end dollar"><span class="text-decoration-line-through text-white">$16.50</span>
+                        $12.00</h3>
+                    <h3>Toasted Waffle</h3>
+                    <hr>
+                    <p>Brewed coffee and steamed milk</p>
+                    <h3 class="float-end dollar">$15.0</h3>
+                    <h3>Fried Chips </h3>
+                    <hr>
+                    <p>Rich Milk and Foam</p>
+                    <h3 class="float-end dollar">$12.50</h3>
+                    <h3>Pancakes</h3>
+                    <hr>
+                    <p>Fresh brewed coffee and steamed milk</p>
+                    <h3 class="float-end dollar">$18.0</h3>
+                    <h3>Banana Cakes</h3>
+                    <hr>
+                    <p>Rich Milk and Foam</p>
+                </div>
+            </div>
+            <div class="menu-2 col-6">
+                <div class="header">
+                    <h2>Favourite Menu</h2>
+                    <h3>Coffee</h3>
+                </div>
+                <div class="content">
+                    <h3 class="float-end dollar"><span class="text-decoration-line-through text-white">$12.50</span>
+                        $7.50</h3>
+                    <h3>Latte</h3>
+                    <hr>
+                    <p>Fresh brewed coffee and steamed milk</p>
+                    <h3 class="float-end dollar">$5.90</h3>
+                    <h3>White Coffee</h3>
+                    <hr>
+                    <p>Brewed coffee and steamed milk</p>
+                    <h3 class="float-end dollar">$5.50</h3>
+                    <h3>Chocolate Milk</h3>
+                    <hr>
+                    <p>Rich Milk and Foam</p>
+                    <h3 class="float-end dollar">$7.50</h3>
+                    <h3>Greentea</h3>
+                    <hr>
+                    <p>Fresh brewed coffee and steamed milk</p>
+                    <h3 class="float-end dollar">$7.25</h3>
+                    <h3>Dark Chocolate</h3>
+                    <hr>
+                    <p>Rich Milk and Foam</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- <div class="testimonials vh-100">testimonials</div> -->
+
+    <footer class="vh-100 row">
+
+        <div class="footer-content  d-flex justify-content-around flex-nowrap">
+            <form class="align-content-center" action="">
+                <div class="footer-text mb-5">
+                    <p class="mt-5">Say Hello</p>
+                    <h2>Contact</h2>
+                </div>
+                <div class="d-flex ">
+                    <div class="name">
+                        <label class="text-white" for="name">Name</label>
+                        <br>
+                        <input class="col-6 w-100" id="name" type="text" placeholder="Enter Your Name">
+                    </div>
+                    <div class="e-mail">
+                        <label class="text-white" for="e-mail">E-mail Adress</label>
+                        <br>
+                        <input class="col-6 w-100" type="email" placeholder="Enter Your E-mail">
+                    </div>
+
+                </div>
+
+                <br>
+                <label class="text-white" for="text-area">How can we help?</label>
+                <br>
+                <textarea class="col-12 w-100" name="text-area" placeholder="Message" id="text-area"></textarea>
+                <input class="btn  rounded-pill d-flex justify-content-center" type="submit" value="Send Message">
+            </form>
+
+            <!-- <div class="d-flex align-content-center fs-6 fw-bold text-white justify-content-center">MAP</div> -->
+        </div>
+
+        <div class="contact text-white p-4 vh-100>
+            <div class="d-flex justify-content-center">
+                <div class="row w-75">
+                    <div class="col-md-4 text-start p-3">
+                        <h4 class="mb-4">Where to find us?</h4>
+                        <p class="fw-bold">Bandra West, Mumbai, Maharashtra 400050, India</p>
+                    </div>
+
+                    <div class="col-md-4 text-start p-3">
+                        <h4 class="mb-4">Contact</h4>
+                        <p class="fw-bold">Phone: <span class="special"><a
+                                    class="fw-normal text-decoration-none text-white" href="">(65) 305 2409
+                                    671</a></span> </p>
+                        <p class="fw-bold">Email: <span class="special"><a
+                                    class="fw-normal text-decoration-none text-white"
+                                    href="">hello@barista.com</a></span></p>
+                    </div>
+
+                    <div class="col-md-4 text-start p-3">
+                        <h4 class="mb-4">Opening Hours</h4>
+                        <ul class="list-unstyled">
+                            <li class="d-flex align-items-center justify-content-between opening-item">
+                                <span class="fw-bold">Monday - Friday</span>
+                                <span class="line"></span>
+                                <span>9:00 - 18:00</span>
+                            </li>
+                            <li class="d-flex align-items-center justify-content-between opening-item">
+                                <span class="fw-bold">Saturday</span>
+                                <span class="line"></span>
+                                <span>11:00 - 16:30</span>
+                            </li>
+                            <li class="d-flex justify-content-between opening-item">
+                                <span>Sunday</span>
+                                <span class="line"></span>
+                                <span class="fw-bold">Closed</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

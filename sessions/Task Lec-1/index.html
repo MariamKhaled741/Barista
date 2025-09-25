@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Body</title>
+</head>
+<body style="
+    background-color: cornflowerblue; 
+    padding: 15px;
+    direction: rtl;
+    line-height: 1.5;
+    font-size: 18px;">
+
+    <h1 style=" 
+        text-align: center;
+        background-color: rgba(22, 22, 166, 0.685);
+        color: white;
+        padding: 20px;
+        font-size: 40px;
+        margin: 0">اجزاء الجسم</h1>
+
+    <hr>
+    <div style="
+        text-align: center;
+        font-size: 25px;">
+        <a href="./head.html" style="color: black;">الرأس </a> &nbsp; &nbsp;
+        <a href="./hand.html" style="color: black;">الذراعين</a> &nbsp; &nbsp;
+        <a href="./leg.html" style="color: black;">الرجلين</a> &nbsp; &nbsp;
+        <a href="./heart.html" style="color: black;">القلب</a> &nbsp; &nbsp;
+        <a href="https://anatomy.medarabic.com/?utm_source=chatgpt.com" style="color: black;" target="_blank">مزيد من المعلومات</a>
+    </div>
+    <hr>
+
+    <img usemap="#body" src="./images/body.png" alt="img" style="display: block; margin: 60px auto;" title="الجسم">
+    <map name="body">
+        <area shape="circle" coords="160,80,60" href="./head.html" title="الرأس">
+        <area shape="circle" coords="165,200,55" href="./heart.html" title="القلب">
+        <area shape="rect" coords="20,220,100,500" href="./hand.html" title="الذراعين">
+        <area shape="rect" coords="100,530,220,770" href="./leg.html" title="الرجلين">
+
+    </map>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form-task</title>
+</head>
+<body>
+    
+    <h1>Student Registration</h1>
+
+    <div style="border: 2px solid green; padding: 10px;">
+            <table border="1px" width="100%" cellspacing="0px">
+        <tr>
+            <td colspan="3">
+                <div style="background-color: rgb(149, 204, 149); padding: 10px; border: 3px solid green;">
+                    <label for="fname">Full name:</label> <br>
+                    <input type="text" placeholder="Enter full name" id="fname" style="width: 100%;">
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                    <div style="background-color: rgb(212, 236, 80); padding: 10px;border: 3px solid rgb(252, 126, 8);">
+                        <label for="em">Email:</label> <br>
+                        <input type="email" placeholder="example@gmail.com" id="em" size="100%">
+                    </div>
+            </td>
+            <td>
+                    <div style="background-color: rgb(186, 164, 200); padding: 10px;border: 3px solid rgb(159, 9, 196);">
+                        <label for="date">Birth day:</label> <br>
+                        <input type="date"  id="date">
+                    </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <div style="background-color: rgb(226, 160, 225); padding: 10px;border: 3px solid rgb(196, 9, 143);">
+                    <label for="ph">Phone:</label> <br>
+                    <input type="number" placeholder="010xxxxxxxx" id="ph" style="width: 100%;">
+                </div>
+            </td>
+            <td>
+                    <div style="background-color: rgb(186, 164, 200); padding: 10px;border: 3px solid rgb(159, 9, 196);">
+                            <label for="pass">Password:</label> <br>
+                            <input type="password"  id="pass" style="width: 100%;">
+                    </div>
+            </td>
+            <td>
+                <div style="background-color: rgb(163, 226, 160); padding: 10px;border: 3px solid rgb(7, 82, 15);">
+                        <label for="favc">Favorite color:</label> <br>
+                        <input type="color"  id="favc" style="width: 100%;">
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="3">
+                    <div style="background-color: rgb(160, 192, 226); padding: 10px;border: 3px solid rgb(16, 24, 191);">
+                            <label for="ch-course">Choose course:</label> <br>
+                            <select name="" id="ch-course" style="width: 100%;">
+                                <option value="html">HTML</option>
+                                <option value="css">CSS</option>
+                                <option value="js">Javascript</option>
+                             </select>
+                    </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                    <div style= "padding:10px; border: 3px solid rgb(213, 184, 39);">
+                            <label>Preferred days:</label> <br>
+
+                            <input type="checkbox"  id="Sunday">
+                            <label for="Sunday"> Sunday</label><br>
+
+                            <input type="checkbox"  id="monday">
+                            <label for="monday"> Monday</label><br>
+
+                            <input type="checkbox"  id="thursday">
+                            <label for="thursday"> Thursday</label>
+                    </div>
+            </td>
+            <td>
+                    <div style="background-color: rgb(163, 226, 160); padding: 10px;border: 3px solid rgb(7, 82, 15);">
+                                <label>Gender:</label><br>
+
+                                <input type="radio" name="gender"  id="m">
+                                <label for="m"> Male</label><br>
+
+                                <input type="radio" name="gender"  id="f">
+                                <label for="f"> Female</label>
+                    </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="3">
+                    <div style="background-color: rgb(226, 160, 160); padding: 10px;border: 3px solid rgb(205, 25, 25);">
+                            <label for="ran">How satisied you with this form?</label><br>
+                            <input type="range" id="ran">
+                    </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                    <div style= "padding:10px; border: 3px solid rgb(213, 184, 39);">
+                        <label for="txtarea">Any additional notes?</label><br>
+                        <textarea name="" id="txtarea" placeholder="write anything you want..." style="width: 100%;"></textarea>
+
+                    </div>
+            </td>
+        </tr>
+    </table>
+
+    <input type="submit" value="submit">
+    <input type="reset" value="reset">
+
+    </div>
+    
+</body>
+</html>

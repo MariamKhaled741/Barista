@@ -1,0 +1,793 @@
+*{
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+
+
+
+
+
+/* Navbar-section */
+
+.nav-item .nav-link{
+    text-transform: capitalize;
+}
+.nav-item .btn-reserve {
+        color: white;
+        border: 2px white solid;
+}
+.nav-item .btn-reserve:hover{
+    color: rgb(129, 62, 34);
+    background-color: white;
+
+}
+.navbar {
+  background-color: rgba(0, 0, 0, 0.45); 
+}
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .btn-reserve  {
+  color: white !important; 
+}
+.navbar .btn-reserve:hover {
+  color: rgb(84, 36, 4) !important;
+}
+.navbar img {
+  filter: brightness(0) invert(1); 
+}
+.navbar .nav-link.active {
+  color: orange !important;
+  
+}
+@media (max-width: 991px) {
+  .navbar-collapse {
+    text-align: center;  
+  }
+
+  .navbar-nav .nav-item {
+    margin: 10px 0;      
+  }
+}
+
+
+/* slider */
+.carousel-item img {
+  animation: zoomOut 5s ease forwards;
+  
+}
+
+.slider {
+  position: relative;
+    overflow: hidden; /* يمنع أي حاجة تطلع برا */
+/*  */
+}
+
+
+@keyframes zoomOut {
+  from {
+    transform: scale(1.2);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+.h-100vh {
+  height: 100vh;      
+  object-fit: cover;   
+}
+
+/* on slider */
+.rectangle {
+  
+  background-color: rgba(0, 0, 0, 0.637);
+  width: 20rem;
+  height: 25rem;
+  border-radius: 1rem;
+  z-index: 20;
+  position: absolute;    
+  top: 50%;              
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.rectangle-text {
+  position: absolute;
+  transform: rotate(-45deg); 
+  /* background-color: aqua; */
+  width: 90%;
+  height: 100px;
+  max-width: 800px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 30;
+
+}
+.welcome {
+  color: rgb(164, 113, 31);
+  font-weight: lighter;
+}
+.rectangle .rectangle-text h1{
+  font-size: 5rem;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+}
+.coffee {
+  color: white;
+  font-weight: lighter;
+}
+.btn-warning {
+  background-color: #a4711f !important; /* اللون الكموني */
+  color: white !important;              /* الكلام أبيض */
+  border: none;
+}
+
+.btn-warning:hover {
+  background-color: #c38d3b !important; 
+  color: white !important;             
+}
+
+/* video section */
+.video-section {
+  background-color: #753f24; 
+}
+
+.video-custom {
+  width: 100%;        
+  max-height: 700px;  
+  border-radius: 1rem;
+  object-fit: cover;  
+}
+.video-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.video-container video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.video-container::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(227, 141, 11, 0.676), transparent);
+  border-radius: 1rem;
+}
+
+.video-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  transform: none;
+  color: #ffffff;
+  text-align: left;
+  z-index: 50;
+  font-weight:500;
+}
+.com {
+  font-size: 0.8rem; 
+}
+
+.cafe {
+  font-size: 3rem; 
+}
+
+.paragra {
+  font-size: 1.5rem; 
+}
+.btn-custom {
+  background-color: transparent !important; 
+  color: white !important;
+  border: 2px solid white !important;
+  font-weight: bold !important;
+}
+
+.btn-custom:hover {
+  background-color: white !important; 
+  color: #6f4e37 !important;
+  border-color: white !important;
+}
+
+/* meet people section */
+section {
+  min-height: 100vh;   
+  display: flex;
+  align-items: center; 
+}
+section h3,
+section h2 {
+  color: #fff !important; 
+}
+
+.person-card {
+  border: none !important;
+  overflow: hidden;
+  border-radius: 25px !important;
+  position: relative;
+}
+
+.card-img-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-img-wrapper img {
+  width: 100%;
+  transition: transform 0.5s ease;
+}
+
+.card-img-wrapper:hover img {
+  transform: scale(1.1);
+}
+
+.gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(20, 20, 20, 0.365), rgba(99, 48, 9, 0.982));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 15px;
+  color: #ffffff;
+  text-align: left;
+}
+
+.ticket {
+  position: absolute;
+  top: 15px;
+  right: -30px;
+  transform: rotate(45deg);
+  background: #5f2c0c;
+  color: #fff;
+  padding: 5px 40px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.gradient-overlay h5 {
+  font-size: 1.8rem;   
+  font-weight: bold;
+}
+
+/* our menue section */
+.menu-section {
+  background: url('/imgs/happy-waitress-giving-coffee-customers-while-serving-them-coffee-shop.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  font-size: 1.2rem;
+}
+.menu-item p {
+  font-size: 1.1rem;        
+  font-weight: 300;         
+  color: rgba(85, 82, 82, 0.881) !important; 
+  margin: 0;                
+}
+.menu-card {
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 20px;
+  color: white;
+}
+
+.menu-item {
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding: 15px 0;
+}
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-card h3 {
+  font-style: italic;     
+  font-weight: bold;        
+  text-align: center;      
+  line-height: 1; 
+}
+
+.menu-card h5 {
+  font-weight: 700;        
+  font-size: 1.8rem;       
+  text-align: center;      
+  line-height: 1.2; 
+  color: #fff;          
+}
+
+/* أسماء الأكلات */
+.dish {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+/* الوصف */
+.menu-item p {
+  font-size: 1rem;        
+  font-weight: 300;         
+  color: rgba(255,255,255,0.7);
+  margin: 0;                
+}
+
+/* الأسعار */
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #8B4513; /* بني */
+}
+
+.old-price {
+  font-size: 1.1rem;
+  color: #fff; 
+  text-decoration: line-through;
+  margin-right: 5px;
+}
+
+.badge-recommend {
+  background-color: #8B4513; /* بني أو أي لون أنتي عايزاه */
+  font-size: 0.75rem !important;       /* أصغر شوية */
+  font-weight: 500; 
+}
+.menu-item .badge.badge-recommend {
+  color: #ffffff !important;
+}
+
+/* reviews section */
+.reviews {
+  background: #7c5c52;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.reviews-header {
+  text-align: center;
+  padding: 40px 20px 20px; 
+  background-color:  #7c5c52;
+}
+
+.reviews-header h3 {
+  font-style: italic;
+  font-weight: 300;
+  margin: 0;
+  color: #ffff;
+}
+
+.reviews-header h2 {
+  font-weight: bold;
+  font-size: 36px;
+  margin: 10px 0 0;
+  color: #fff;
+}
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  width: 6px;
+  background: white;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -3px;
+}
+
+.timeline::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* الدايرة اللي تحت */
+.timeline::before,
+.timeline::after {
+  z-index: 1;
+}
+.timeline-end {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.bubble {
+  background: transparent;
+  overflow: hidden;
+  color: #333;
+  border-radius: 12px;
+  margin: 20px 0;
+  width: 45%;
+  position: relative;
+}
+
+.bubble.left { left: 0; }
+.bubble.right { left: 55%; }
+
+.bubble-top {
+  position: relative;
+}
+
+.bubble-top .cover {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+  display: block;
+}
+
+.bubble-top .profile {
+  position: absolute;
+  top: 50px;
+  left: 20px;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid white;
+}
+
+.bubble-top .profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bubble-top .info {
+  position: absolute;
+  top: 65px;
+  left: 110px;
+  margin: 0;
+  color: #fff;
+}
+
+.bubble-top .info h4 {
+  font-weight: bold;
+  margin: 0;
+}
+
+.bubble-top .info span {
+  font-style: italic;
+  font-size: 14px;
+}
+
+.bubble-bottom {
+  background: #e6a26f;
+  padding: 20px;
+  border-radius: 0 0 12px 12px;
+  margin-top: 0;
+  color: rgba(255, 255, 255, 0.708);
+  text-align: left;
+}
+
+.bubble-bottom p {
+  margin: 0 0 10px;
+}
+
+.bubble-bottom hr {
+  border: 0;
+  height: 1px;
+  background: white;
+  margin: 10px 0;
+}
+
+.rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stars {
+  font-size: 20px;
+  color: rgb(255, 255, 255);
+}
+
+.score {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+/* ريسبونسف */
+@media (max-width: 768px) {
+  .timeline::before,
+  .timeline::after,
+  .timeline-end {
+    display: none; /* نخفي الخط والدواير */
+  }
+
+  .bubble {
+    width: 100%;
+    left: 0 !important;
+    margin: 20px 0;
+  }
+}
+
+/* contact section */
+.contact {
+  position: relative;
+  background: url("/imgs/young-female-barista-wear-face-mask-serving-take-away-hot-coffee-paper-cup-consumer-cafe.jpg") no-repeat center/cover;
+  height: 400px; /* ارتفاع الصورة */
+}
+
+.contact-box {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(#42240572, #2c1601); /* جردينت */
+  z-index: 2;
+  display: flex;
+  align-items: center;
+}
+
+.contact-content {
+  max-width: 900px;
+  color: white;
+}
+
+.contact-content h3 {
+  font-style: italic;
+  font-weight: 300;
+  margin: 0;
+  color: #fff;
+}
+
+.contact-content h2 {
+  font-weight: bold;
+  font-size: 40px;
+  margin: 10px 0 20px;
+  color: #fff;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  font-style: italic;
+  font-weight: 300;
+  margin-bottom: 5px;
+  color: white;
+}
+
+form input,
+form textarea {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.7);
+  padding: 10px;
+  margin-bottom: 20px;
+  color: white;
+  outline: none;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+  color: rgba(255,255,255,0.9);
+}
+
+form input:hover,
+form textarea:hover {
+  background: #5c2311;
+}
+
+form textarea {
+  min-height: 100px;
+  resize: none;
+  border-radius: 15px;
+}
+
+form button.btn-send {
+  background: #5c2311;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 50px;
+  width: fit-content;
+  align-self: center;
+}
+
+form button.btn-send:hover {
+  background: white;
+  color: #5c2311;
+}
+.form-row {
+  display: flex;
+  gap: 20px; /* مسافة بين الاسم والايميل */
+}
+.form-row input {
+  flex: 1; /* يخليهم ياخدوا نفس المساحة */
+}
+input, button, .form-row {
+  border-radius: 12px;
+}
+.form-column {
+  display: flex;
+  flex-direction: column; /* الحقول تحت اللابل */
+  flex: 1; /* ياخد نفس المساحة لكل عمود */
+}
+
+.form-column input {
+  width: 100%;
+}
+
+form input,
+form textarea {
+  transition: all 0.3s ease;
+}
+
+form input:hover,
+form textarea:hover {
+  background: #5c2311;
+}
+
+/* contact footer */
+.contact-footer {
+  background-color: #2c1601;
+  color: white;
+  padding:30px 20px;
+}
+
+.footer-container {
+  display: flex;
+  gap: 40px;
+  max-width: 100%;      /* container-fluid */
+  margin: 0 auto;
+  flex-wrap: wrap;      /* للتجاوب مع الشاشات الصغيرة */
+  
+}
+
+.footer-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 250px;     /* حتى لا يصبح ضيق جداً */
+}
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;       /* يركّز المحتوى */
+  padding: 0 60px;      /* المسافة من الجوانب */
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+.footer-column h4 {
+  font-weight: bold;
+  font-style: italic;
+  margin: 0;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.footer-column p {
+  margin: 0;
+  font-weight: 300;
+  font-style: italic;
+  margin: 2px 0;
+}
+
+.footer-column p strong {
+  font-weight: bold;
+  font-style: normal;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin: 5px 0;
+}
+
+.social-icons .icon {
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.hours p {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+}
+
+.hours p span {
+  font-weight: bold; /* الساعات والكلمة Closed */
+}
+
+.hours hr {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.5);
+  margin: 5px 0;
+}
+
+.copyright {
+  font-style: italic;
+  font-weight: 300;
+  font-size: 12px;
+  margin-top: 15px;
+}
+.social-icons i {
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
